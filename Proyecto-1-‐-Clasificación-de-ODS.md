@@ -5,4 +5,4 @@ A continuación, se presentan los enlaces a los entregables referentes a la etap
 * [Documento](aaa)
 * [Notebook](aaa)
 * [Video](aaa)
-* [Datos Etíquetados](aaa)
+* [Datos Etíquetados](https://github.com/MrCheesyBurgerU/Proyecto1_Bi_202420/blob/main/data/TestODScat_345_predicted.xlsx)
