@@ -1,1 +1,3 @@
 # Etapa 1
+
+A continuación, se presentan los enlaces a los entregables referentes a la etapa 1 del proyecto. Cabe resaltar que todos los entregables se encuentran en el repositorio y estos enlaces solo son una forma fácil y sencilla de accederlos.
